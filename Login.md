@@ -1,4 +1,8 @@
-```
+<details>
+<summary>SecurityConfig.java</summary>
+<div markdown="1"
+
+
 /**
  * 스프링 시큐리티를 설정하는 Config
  */
@@ -52,3 +56,7 @@ public class SecurityConfig {
         return new BCryptPasswordEncoder();
     }
 }
+
+</div>
+</details>
+
